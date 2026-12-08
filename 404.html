@@ -274,12 +274,10 @@
     <!-- Top Bar -->
     <nav class="glass-nav">
         <a href="/" class="brand-link">
-            <img src="https://myflix.techlasiya.com/logo.png" 
-                 srcset="/logo.png 1x, https://raw.githubusercontent.com/nxt-owner/MyFlix/main/logo.png 2x" 
-                 onerror="this.onerror=null; this.src='https://raw.githubusercontent.com/nxt-owner/MyFlix/main/logo.png';" 
-                 alt="MyFlix App Icon" 
-                 class="brand-icon" 
-                 id="navLogo">
+            <img src="https://myflix.techlasiya.com/logo.png"
+                srcset="/logo.png 1x, https://raw.githubusercontent.com/nxt-owner/MyFlix/main/logo.png 2x"
+                onerror="this.onerror=null; this.src='https://raw.githubusercontent.com/nxt-owner/MyFlix/main/logo.png';"
+                alt="MyFlix App Icon" class="brand-icon" id="navLogo">
             <span>MY<span style="color: var(--primary-light);">FLIX</span></span>
         </a>
         <a href="/index.html" class="btn-nav-home" id="navHomeBtn">
@@ -337,7 +335,7 @@
             const { type, id } = deepLink;
             const typeLabel = type === 'tv' ? 'TV Series' : 'Movie';
             const appUrl = `slcinema://app/${type}/${id}`;
-            const apkUrl = "https://github.com/nxt-owner/MyFlix/releases/download/V2.4.2/app-release.apk";
+            const apkUrl = "https://github.com/nxt-owner/MyFlix/releases/download/V2.4.6/2.4.6.apk";
 
             document.title = `MyFlix - Opening ${typeLabel}...`;
             portalBadge.innerHTML = `<span style="width:8px;height:8px;background:#10b981;border-radius:50%;display:inline-block;"></span> Deep-Link Detected`;
@@ -385,7 +383,7 @@
                     <i data-lucide="home"></i>
                     <span>Return to Homepage</span>
                 </a>
-                <a href="https://github.com/nxt-owner/MyFlix/releases/download/V2.4.2/app-release.apk" class="btn-portal-secondary" download>
+                <a href="https://github.com/nxt-owner/MyFlix/releases/download/V2.4.6/2.4.6.apk" class="btn-portal-secondary" download>
                     <i data-lucide="download"></i>
                     <span>Download MyFlix App (APK)</span>
                 </a>
